@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0b0d10;
+  --bg-surface: #12161d;
+  --bg-elevated: #171c25;
+  --border-subtle: #232834;
+  --text-primary: #f4f6f9;
+  --text-muted: #8a93a2;
+  --accent-red: #e10600;
+}
+
+.theme-high-contrast {
+  --bg-primary: #050608;
+  --bg-surface: #0c0f14;
+  --bg-elevated: #131820;
+  --border-subtle: #2f3747;
+}
+
+.theme-slate {
+  --bg-primary: #0e1116;
+  --bg-surface: #151a22;
+  --bg-elevated: #1c222d;
+  --border-subtle: #2b3240;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek engineering scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0d10;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #272d3a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b4457;
+}
+
+/* Custom range input styling for pitwall sliders */
+input[type='range'] {
+  accent-color: #e10600;
+}
